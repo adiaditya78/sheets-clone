@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#container{
+    display: grid;
+    grid-template-columns: 35px auto;
+    width: fit-content;
+}
+.junction{
+    position:sticky;
+    top: 0;
+    left: 0;
+    background-color: azure;
+    height: 25px;
+    z-index: 9999;
+    border: 1px solid gray;
+}
+#head-row{
+    background-color:aliceblue;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+.head-row{
+    padding: 1px;
+    font-size: 14px;
+    text-align: center;
+    height: 25px;
+    width: 130px;
+    border: 1px solid gray;
+}
+
+.serial-col{
+    padding: 1px;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid gray;
+    height: 25px;
+    width: 35px;
+}
+
+#serial-col{
+    position: sticky;
+    left: 0;
+    background-color: azure;
+    z-index: 998;
+}
+
+.body-div{
+    display: flex;
+    height: 25px;
+}
+.body-input{
+    border: 1px solid rgba(128, 128, 128,0.5);
+    width: 130px;
+    padding: 1px;
+    transition: border-color 0.3s ease;
+}
+.body-input:focus{
+    outline: none;
+    border: 3px solid rgb(5, 163, 243);
+}
+
+#tools{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+}
+#tool-bar{
+    background-color: beige;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 80%;
+}
+form{
+    margin: 5px;
+}
+#font_family, #font_size{
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    height: 35px;
+    outline: none;
+}
+#font_size{
+    width: 60px;
+    text-align: center;
+}
+
+#input-bold, #input-italic, #input-strike, #text-color, #fill-color, #left-align, #center-align, #right-align, #underline{
+    visibility: hidden;
+    width: 0;
+    height: 0;
+}
+
+label{
+    cursor: pointer;
+    font-size: 25px;
+    padding: 5px;
+    border-radius: 5px;
+}
+label:hover, input:hover, select:hover{
+    background-color:lightslategray;
+}
+input:checked + label{
+    background-color: aqua;
+}

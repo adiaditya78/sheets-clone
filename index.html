@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="s.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+</head>
+<body>
+    <!-- Tool Bar  -->
+    <div id="tools">
+        <div id="tool-bar">
+            <form action="" id="form-input">
+                <select name="font-family" id="font_family">
+                    <option value="Arial">Default</option>
+                    <option value="Times New Roman">Time New Roman</option>
+                    <option value="fantasy">fantasy</option>
+                    <option value="monospace">monospace</option>
+                    <option value="cursive">Cursive</option>
+                    <option value="sans-serif">Sans-Serif</option>
+                </select>
+
+                <input type="text" name="font-size" id="font_size" min="1" max="36" placeholder="16" value="16">
+
+                <input type="checkbox" name="bold" id="input-bold">
+                <label for="input-bold" class="material-symbols-outlined"> format_Bold</label>
+
+                <input type="checkbox" name="italic" id="input-italic">
+                <label for="input-italic" class="material-symbols-outlined"> format_italic</label>
+
+                <input type="checkbox" name="underline" id="underline">
+                <label for="underline" class="material-symbols-outlined"> format_underlined</label>
+
+                <input type="checkbox" name="strikethrough" id="input-strike">
+                <label for="input-strike" class="material-symbols-outlined"> strikethrough_s</label>
+
+                <input type="color" name="text_color" id="text-color" value="#000000">
+                <label for="text-color" class="material-symbols-outlined"> format_color_text</label>
+
+                <input type="color" name="fill_color" id="fill-color" value="#ffffff">
+                <label for="fill-color" class="material-symbols-outlined"> format_color_fill</label>
+
+                <input type="radio" name="align" 
+                id="left-align" value="left">
+                <label for="left-align" class="material-symbols-outlined">format_align_left</label>
+
+                <input type="radio" name="align" id="center-align" value="center">
+                <label for="center-align" class="material-symbols-outlined">format_align_center</label>
+
+                <input type="radio" name="align" id="right-align" value="right">
+                <label for="right-align" class="material-symbols-outlined">format_align_right</label>
+            </form>
+        </div>
+    </div>
+    <div id="formula">
+        <div id="input-index">
+        </div>
+        <div id="line"></div>
+        <div id="formula"></div>
+    </div>
+    <div id="container">
+        <div class="junction"></div>
+        <div id="head-row"></div>
+        <div id="serial-col"></div>
+        <div id="body"></div>
+    </div>
+    <script src="srcipt.js"></script>
+</body>
+</html>
